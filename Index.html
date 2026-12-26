@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amor Verdadeiro ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    color: white;
+    text-align: center;
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 500px;
+    margin: 50px auto;
+    background: rgba(255,255,255,0.15);
+    padding: 30px 20px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.heart {
+    font-size: 65px;
+    margin: 20px;
+    animation: bater 1s infinite;
+}
+
+@keyframes bater {
+    50% { transform: scale(1.2); }
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+button {
+    background: white;
+    color: #e84367;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ffe0e8;
+}
+
+#mensagem {
+    margin-top: 25px;
+    font-weight: bold;
+}
+
+footer {
+    margin-top: 35px;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Amor Verdadeiro ❤️</h1>
+
+    <div class="heart">❤️</div>
+
+    <p>
+        O amor verdadeiro não é apenas dizer
+        "eu te amo", mas demonstrar todos os dias
+        com carinho, respeito e fidelidade.
+    </p>
+
+    <button onclick="mostrarAmor()">
+        Clica aqui ❤️
+    </button>
+
+    <div id="mensagem"></div>
+
+</div>
+
+<footer>
+    © 2026 Amor Verdadeiro
+</footer>
+
+<script>
+function mostrarAmor() {
+    document.getElementById("mensagem").innerHTML =
+    "O verdadeiro amor nunca desiste de cuidar! ❤️";
+}
+</script>
+
+</body>
+</html>
